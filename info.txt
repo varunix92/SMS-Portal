@@ -1,0 +1,1 @@
+Designed and implemented an SMS portal with cloud deployment on AWS, ensuring reliable message delivery, scalability, and secure data handling.
